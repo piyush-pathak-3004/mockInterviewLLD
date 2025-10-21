@@ -1,4 +1,4 @@
-package org.lldpractice.Models;
+package org.lldpractice.mockInterview1.Models;
 
 import java.util.ArrayList;
 import java.util.List;

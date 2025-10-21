@@ -1,8 +1,8 @@
-package org.lldpractice;
+package org.lldpractice.mockInterview1;
 
-import org.lldpractice.Models.Post;
-import org.lldpractice.Service.PostManager;
-import org.lldpractice.Service.UserManager;
+import org.lldpractice.mockInterview1.Models.Post;
+import org.lldpractice.mockInterview1.Service.PostManager;
+import org.lldpractice.mockInterview1.Service.UserManager;
 
 import java.util.List;
 

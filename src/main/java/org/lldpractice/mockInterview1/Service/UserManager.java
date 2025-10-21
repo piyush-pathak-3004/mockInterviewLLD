@@ -1,7 +1,7 @@
-package org.lldpractice.Service;
+package org.lldpractice.mockInterview1.Service;
 
-import org.lldpractice.Models.Post;
-import org.lldpractice.Models.User;
+import org.lldpractice.mockInterview1.Models.Post;
+import org.lldpractice.mockInterview1.Models.User;
 
 import java.util.*;
 import java.util.stream.Collectors;
